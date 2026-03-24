@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Employee Management System</h1>
+
+<div class="container">
+    <h2>Add / Update Employee</h2>
+
+    <input type="number" id="id" placeholder="ID (for update)">
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="department" placeholder="Department">
+    <input type="number" id="salary" placeholder="Salary">
+
+    <br>
+
+    <button onclick="addEmployee()">Add</button>
+    <button onclick="updateEmployee()">Update</button>
+
+    <p id="message"></p>
+</div>
+
+<div class="container">
+    <h2>Search Employee</h2>
+
+    <input type="number" id="searchId" placeholder="Enter ID">
+    <button onclick="getEmployeeById()">Search</button>
+
+    <p id="searchResult"></p>
+</div>
+
+<div class="container">
+    <h2>Employee List</h2>
+
+    <button onclick="loadEmployees()">Refresh</button>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th><th>Name</th><th>Dept</th><th>Salary</th><th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="employeeTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
